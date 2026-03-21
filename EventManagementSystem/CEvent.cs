@@ -57,7 +57,4 @@ namespace EventManagementSystem
             return $"{Name} ({TypeOfEvent}) - {Date:d}";
         }
     }//class
-
-
-
 }//namespace
